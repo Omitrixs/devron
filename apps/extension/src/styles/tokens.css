@@ -1,0 +1,77 @@
+:root {
+  /* Brand */
+  --devron-color-brand: #d5d5d5;
+  --devron-color-brand-strong: #f0f0f0;
+
+  /* Backgrounds */
+  --devron-color-background: #0b0b0d;
+  --devron-color-surface: #111114;
+  --devron-color-surface-elevated: #18181c;
+  --devron-color-surface-interactive: #202025;
+
+  /* Text */
+  --devron-color-text-primary: #f2f2f3;
+  --devron-color-text-secondary: #a2a2aa;
+  --devron-color-text-muted: #808089;
+
+  /* Borders */
+  --devron-color-border: #29292f;
+  --devron-color-border-strong: #3b3b43;
+
+  /* Accent */
+  --devron-color-accent: #b8a6ff;
+
+  /* Feedback */
+  --devron-color-success: #70c99b;
+  --devron-color-warning: #e9bb70;
+  --devron-color-error: #ed8585;
+
+  /* Typography */
+  --devron-font-family-sans: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --font-size-xs: 0.75rem;
+  --font-size-sm: 0.875rem;
+  --font-size-base: 1rem;
+  --font-size-lg: 1.125rem;
+  --font-size-xl: 1.25rem;
+  --font-size-2xl: 1.5rem;
+
+  --font-weight-normal: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --line-height-tight: 1.25;
+  --line-height-normal: 1.5;
+  --line-height-relaxed: 1.7;
+
+  /* Spacing */
+  --spacing-1: 0.25rem;
+  --spacing-2: 0.5rem;
+  --spacing-3: 0.75rem;
+  --spacing-4: 1rem;
+  --spacing-5: 1.25rem;
+  --spacing-6: 1.5rem;
+  --spacing-8: 2rem;
+  --spacing-10: 2.5rem;
+  --spacing-12: 3rem;
+
+  /* Radius */
+  --radius-sm: 0.375rem;
+  --radius-md: 0.625rem;
+  --radius-lg: 0.875rem;
+  --radius-xl: 1.125rem;
+  --radius-full: 9999px;
+
+  /* Layout */
+  --header-height: 3.75rem;
+  --input-min-height: 3.5rem;
+  --content-padding: 1rem;
+
+  /* Motion */
+  --duration-fast: 150ms;
+  --duration-normal: 200ms;
+  --duration-slow: 300ms;
+
+  --ease-standard: cubic-bezier(0.2, 0, 0, 1);
+}

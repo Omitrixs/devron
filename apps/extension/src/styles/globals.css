@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+@import './tokens.css';
+
+@theme inline {
+  --color-brand: var(--devron-color-brand);
+  --color-background: var(--devron-color-background);
+  --color-surface: var(--devron-color-surface);
+  --color-surface-elevated: var(--devron-color-surface-elevated);
+  --color-text-primary: var(--devron-color-text-primary);
+  --color-text-secondary: var(--devron-color-text-secondary);
+  --color-text-muted: var(--devron-color-text-muted);
+  --color-border: var(--devron-color-border);
+  --color-accent: var(--devron-color-accent);
+  --color-success: var(--devron-color-success);
+  --color-warning: var(--devron-color-warning);
+  --color-error: var(--devron-color-error);
+  --font-sans: var(--devron-font-family-sans);
+}
+
+html {
+  background: var(--devron-color-background);
+}
+
+body {
+  background: var(--devron-color-background);
+  color: var(--devron-color-text-primary);
+  font-family: var(--devron-font-family-sans);
+}

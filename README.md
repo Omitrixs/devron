@@ -21,9 +21,9 @@ Rather than simply generating responses, DEVRON is being designed to retrieve re
 - **Extensibility:** Build a modular foundation for future capabilities.
 - **Engineering quality:** Emphasise testing, security, maintainability, and measurable performance.
 
-## Initial Product Scope
+## Product Scope
 
-The initial development scope includes:
+The planned initial product capabilities include:
 
 - Voice-first interaction through a Chrome Side Panel.
 - Text-based questions and AI responses.
@@ -32,40 +32,139 @@ The initial development scope includes:
 - Clickable source references.
 - Explicit, user-initiated webpage context.
 
+These are product objectives, not claims that every capability is currently implemented.
+
 Future capabilities may include document intelligence, personal knowledge management, and an interactive learning assistant.
+
+## Current Development Status
+
+DEVRON has completed its initial repository foundation and Chrome extension foundation.
+
+The current extension includes:
+
+- Chrome Extension Manifest V3 configuration.
+- WXT-based extension development environment.
+- React and TypeScript application foundation.
+- Chrome Side Panel as the primary interface.
+- Tailwind CSS v4 integration.
+- Centralised design tokens.
+- Initial DEVRON visual identity and interface components.
+- Responsive conversation layout and message composer.
+- Accessible loading and error presentation components.
+
+The current interface is a foundation for future functionality.
+
+**Not yet implemented:**
+
+- Actual microphone recording and audio processing.
+- Speech-to-text transcription.
+- AI provider integration.
+- Backend API.
+- Live web research.
+- Actual message submission and AI responses.
+- Source retrieval and citation validation.
+- User accounts and persistent conversations.
+
+## Technology Stack
+
+### Extension
+
+- Chrome Extension Manifest V3
+- WXT
+- React
+- TypeScript
+- Tailwind CSS v4
+- Lucide React
+
+### Planned Backend
+
+- Cloudflare Workers
+- Hono
+- TypeScript
+- GroqCloud for AI inference
+
+Backend technologies and integrations will be validated during their respective implementation phases.
 
 ## Repository Structure
 
 ```text
 devron/
 ├── apps/
-│   ├── extension/     # Chrome extension
-│   └── api/           # Backend API
-├── packages/          # Shared packages when needed
-├── docs/              # Public project documentation
-└── README.md
+│   └── extension/
+│       ├── entrypoints/
+│       │   ├── background.ts
+│       │   └── sidepanel/
+│       └── src/
+│           ├── app/
+│           ├── components/
+│           └── styles/
+├── packages/
+├── README.md
+└── ...
 ```
 
-## Technology Direction
+Shared packages will be introduced when genuinely needed.
 
-The initial architecture is planned around:
+## Design System
 
-- Chrome Extension Manifest V3
-- WXT
-- React
-- TypeScript
-- Tailwind CSS
-- Cloudflare Workers
-- Hono
-- GroqCloud for AI inference
+The extension uses a centralised design system to maintain visual consistency.
 
-Technology choices and integrations will be validated during implementation.
+- Design tokens: `apps/extension/src/styles/tokens.css`
+- Global styles and Tailwind integration: `apps/extension/src/styles/globals.css`
+- Application shell: `apps/extension/src/app/`
+- Interface components: `apps/extension/src/components/`
 
-## Development Status
+The visual direction is premium, minimal, futuristic, and sophisticated, using a dark interface and platinum-inspired brand identity.
 
-DEVRON is currently in its foundation and repository setup phase.
+The design system prioritises accessibility, readable contrast, reduced-motion preferences, responsive layouts, and efficient rendering.
 
-Core application functionality has not yet been implemented.
+## Development Environment
+
+Requirements:
+
+- Node.js
+- npm
+- Git
+
+The repository uses pnpm `12.31.0` through npm exec to ensure a consistent package manager version.
+
+### Install dependencies
+
+From the repository root:
+
+```bash
+npm exec --yes --package=pnpm@12.31.0 -- pnpm install
+```
+
+### Run the extension in development mode
+
+```bash
+npm exec --yes --package=pnpm@12.31.0 -- pnpm --filter @devron/extension dev
+```
+
+### Run quality checks
+
+```bash
+npm exec --yes --package=pnpm@12.31.0 -- pnpm run lint
+
+npm exec --yes --package=pnpm@12.31.0 -- pnpm run format:check
+
+npm exec --yes --package=pnpm@12.31.0 -- pnpm --filter @devron/extension typecheck
+```
+
+### Build the Chrome extension
+
+```bash
+npm exec --yes --package=pnpm@12.31.0 -- pnpm --filter @devron/extension build
+```
+
+The production extension output is generated in:
+
+```text
+apps/extension/.output/chrome-mv3/
+```
+
+Load this directory as an unpacked extension through Chrome's Extensions page when testing a production build.
 
 ## Engineering Approach
 
@@ -78,10 +177,6 @@ Development follows a feature-driven process:
 5. Document implementation and update project progress.
 
 The project prioritises measurable engineering quality over simply producing a working demonstration.
-
-## Getting Started
-
-Development setup instructions will be added as the extension and backend applications are scaffolded.
 
 ## License
 
